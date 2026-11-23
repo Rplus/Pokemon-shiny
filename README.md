@@ -1,4 +1,10 @@
-*Psst — looking for a shareable component template? Go here --> [sveltejs/component-template](https://github.com/sveltejs/component-template)*
+> [!WARNING]
+> **Repository Moved / 專案已搬遷**
+> 
+> This repository has been archived(?) and is no longer maintained. Please visit the new repository for the latest updates and to open new issues:
+> 本儲存庫已封存並停止維護，請前往新儲存庫獲取最新更新或回報問題：
+> 
+> 🔗 **New Repository / 新專案連結**: [https://github.com/rplus/pokemongo-shiny/](https://github.com/rplus/pokemongo-shiny/)
 
 ---
 
